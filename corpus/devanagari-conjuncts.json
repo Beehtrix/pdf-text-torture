@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "devanagari-conjuncts",
+  "pdf": "devanagari-conjuncts.pdf",
+  "sha256": "7b9b3d37b2ab8aa28640aae04ad8213dd66fc3a2df6b564d882f3cd67d55cbfd",
+  "category": "devanagari",
+  "title": "Conjunct glyphs map to three code points",
+  "recovery": "spec",
+  "expected": "क्षेत्र ज्ञान पत्र",
+  "why": "Each of क्ष, त्र and ज्ञ is one glyph for consonant + virama + consonant. Losing the extra code points, or splitting at the zero-width vowel mark, corrupts the word."
+}

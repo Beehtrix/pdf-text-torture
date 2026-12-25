@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "rotated-text-90",
+  "pdf": "rotated-text-90.pdf",
+  "sha256": "5223d6da4cf664dd643e138301c582965f8d26c3633e5eca2f7f273086af3de7",
+  "category": "rotation",
+  "title": "Sideways text on an unrotated page",
+  "recovery": "heuristic",
+  "expected": "Quarterly report\nRevenue rose in the north\nCosts fell in the south\nOutlook remains steady",
+  "why": "The same drawing without /Rotate, as in a landscape table on a portrait page. Line grouping has to use the text direction, not the page axes."
+}

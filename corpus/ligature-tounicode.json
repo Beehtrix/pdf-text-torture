@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "ligature-tounicode",
+  "pdf": "ligature-tounicode.pdf",
+  "sha256": "2bdff347ff279ff52c8044373ae2f52a1e3ed0ad9d2b250b26a452039a45837e",
+  "category": "ligatures",
+  "title": "One ligature glyph maps to several letters",
+  "recovery": "spec",
+  "expected": "The office staff filed five efficient workflow offers",
+  "why": "ToUnicode maps the single ffi glyph to three characters. Extractors that assume one code gives one character drop letters ('ofce')."
+}

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "devanagari-actualtext",
+  "pdf": "devanagari-actualtext.pdf",
+  "sha256": "4cbed06a4d6bf45232a0ef259f67428825eb81fbd1bc3f9a7981f87930953c9f",
+  "category": "devanagari",
+  "title": "The same line, repaired with /ActualText",
+  "recovery": "spec",
+  "expected": "हिन्दी किताब",
+  "why": "Identical painting, but each word is wrapped in a /Span with /ActualText giving the right spelling. Passes only if the extractor honours /ActualText or reorders."
+}

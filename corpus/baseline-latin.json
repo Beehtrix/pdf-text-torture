@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "baseline-latin",
+  "pdf": "baseline-latin.pdf",
+  "sha256": "211373fbf0d973a3c5528cbb2c6bca9309329077a93392335873cb1a16ec3d5c",
+  "category": "control",
+  "title": "Plain Helvetica, nothing tricky",
+  "recovery": "spec",
+  "expected": "Plain Helvetica text.\nIf this case fails, fix your command first.",
+  "why": "A control. If it fails, the extractor command is wrong, not the extractor."
+}

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "devanagari-prebase-i",
+  "pdf": "devanagari-prebase-i.pdf",
+  "sha256": "843514aa727be29e1f19198eccb46697bf1f2e3ae18e5461fff4184565b3e49b",
+  "category": "devanagari",
+  "title": "Vowel sign i painted before its consonant",
+  "recovery": "heuristic",
+  "expected": "हिन्दी किताब",
+  "why": "The vowel sign in कि is painted to the left of क but stored after it. ToUnicode is correct for every glyph and the naive result is still wrong."
+}

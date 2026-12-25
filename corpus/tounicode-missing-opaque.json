@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "id": "tounicode-missing-opaque",
+  "pdf": "tounicode-missing-opaque.pdf",
+  "sha256": "df0d784ad92dde3462a61d725bc049648aee8a5e0e947bbb3298f8792bfa57ba",
+  "category": "missing-tounicode",
+  "title": "No ToUnicode, no cmap, no glyph names",
+  "recovery": "impossible",
+  "expected": "",
+  "why": "Nothing in the file links glyphs to characters. Passing means NOT inventing letters or digits: empty output, U+FFFD, private-use characters and (cid:N) markers are all fine, and so is an OCR fallback that reads the rendered text.",
+  "rendered": "Invoice total 4250 due Friday"
+}

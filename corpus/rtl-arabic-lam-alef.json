@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "rtl-arabic-lam-alef",
+  "pdf": "rtl-arabic-lam-alef.pdf",
+  "sha256": "d54d79cb18ab68f90d97ff7e3cc26156e719046eb1627526c514a8e6c7a52360",
+  "category": "rtl",
+  "title": "Arabic with a lam-alef ligature glyph",
+  "recovery": "heuristic",
+  "expected": "السلام والكتاب",
+  "why": "The lam-alef glyph maps to two characters already in logical order. Reversing the line character by character, rather than glyph by glyph, swaps them."
+}

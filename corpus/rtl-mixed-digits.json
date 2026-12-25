@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "rtl-mixed-digits",
+  "pdf": "rtl-mixed-digits.pdf",
+  "sha256": "7aec2a8996e8ea2cb301435974be1fdd7720988d2d5bc40af240a6748385273f",
+  "category": "rtl",
+  "title": "Hebrew line with a number and a Latin word",
+  "recovery": "heuristic",
+  "expected": "מחיר 250 היום PDF חדש",
+  "why": "Hebrew must be reversed into logical order while 250 and PDF must not be. Reversing the whole line gives 052 and FDP."
+}

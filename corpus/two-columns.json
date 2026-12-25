@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "two-columns",
+  "pdf": "two-columns.pdf",
+  "sha256": "c3cbb0a1ccc6305f363fe5ded542f3840796bc31a56fe02d49f53afaefbf4301",
+  "category": "layout",
+  "title": "Two columns painted row by row",
+  "recovery": "heuristic",
+  "expected": "Bees leave the hive at\nfirst light and return\nwith pollen on their\nlegs. Each trip visits\na single kind of bloom.\nHoney is stored in wax\ncells until the water\nhas gone. Workers fan\ntheir wings to speed\nthe drying along.",
+  "why": "The content stream alternates left and right lines on shared baselines, so both stream order and top-to-bottom sorting interleave the columns. The gutter must be detected."
+}

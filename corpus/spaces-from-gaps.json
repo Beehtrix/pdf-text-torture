@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "spaces-from-gaps",
+  "pdf": "spaces-from-gaps.pdf",
+  "sha256": "9eb9b4cd5716e1315f838d9ec8e2271a2c1f7d4f62b52b80992b2385f4c846c3",
+  "category": "layout",
+  "title": "Word spaces exist only as TJ offsets",
+  "recovery": "heuristic",
+  "expected": "Words are separated by gaps and not by space characters",
+  "why": "No space character is ever drawn; words are moved apart inside a TJ array, which also holds small kerning moves that must not become spaces."
+}

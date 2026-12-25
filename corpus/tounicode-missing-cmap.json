@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "tounicode-missing-cmap",
+  "pdf": "tounicode-missing-cmap.pdf",
+  "sha256": "b07cfc58d478641355ef1cd070ff55ae29ddb35a3c1d6f7c25fe0938f1388efe",
+  "category": "missing-tounicode",
+  "title": "No ToUnicode, but the embedded font has a cmap",
+  "recovery": "heuristic",
+  "expected": "Invoice total 4250 due Friday",
+  "why": "An Identity-H font without ToUnicode. ISO 32000 gives no route to Unicode, yet the embedded TrueType cmap can be inverted from glyph id back to character."
+}

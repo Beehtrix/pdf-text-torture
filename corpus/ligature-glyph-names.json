@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "ligature-glyph-names",
+  "pdf": "ligature-glyph-names.pdf",
+  "sha256": "959af2d70d5cad6dfdbfe02e8bea2fbc45736a80e2ffb0d21196ce5279d86933",
+  "category": "ligatures",
+  "title": "No ToUnicode, only names like f_f_i",
+  "recovery": "heuristic",
+  "expected": "The office staff filed five efficient workflow offers",
+  "why": "The font has no ToUnicode; codes lead to glyph names through /Differences. fi and fl are standard names, but f_f and f_f_i must be split at the underscore as the Adobe Glyph List specification describes."
+}

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "rotated-page-90",
+  "pdf": "rotated-page-90.pdf",
+  "sha256": "9feb25f0f6e97af8acbaccb0add92796c80014004f9e31f2896d6a98b051ae1e",
+  "category": "rotation",
+  "title": "Landscape page made with /Rotate 90",
+  "recovery": "spec",
+  "expected": "Quarterly report\nRevenue rose in the north\nCosts fell in the south\nOutlook remains steady",
+  "why": "Text is drawn sideways and /Rotate 90 turns it upright. Extractors that ignore /Rotate see a page of vertical text, and may emit one letter per line."
+}

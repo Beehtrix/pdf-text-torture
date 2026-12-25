@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "ligature-presentation-forms",
+  "pdf": "ligature-presentation-forms.pdf",
+  "sha256": "3ccdd5f20a502c125309794e1bb026bcb605205efdc9a2a6306eaa1bee24abf4",
+  "category": "ligatures",
+  "title": "ToUnicode uses U+FB00..FB03",
+  "recovery": "spec",
+  "expected": "The office staff filed five efficient workflow offers",
+  "why": "ToUnicode maps ligature glyphs to the compatibility characters U+FB00..FB03. Copying them through is faithful to the file, but a search for 'office' then misses. Reported as 'compat' unless the output is folded to plain letters."
+}

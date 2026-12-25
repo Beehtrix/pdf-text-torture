@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "rtl-hebrew",
+  "pdf": "rtl-hebrew.pdf",
+  "sha256": "d3f832bebe012157aad055568b82d8c371bd0fdfeee85ed0da61e56164f3c547",
+  "category": "rtl",
+  "title": "Hebrew painted in visual order",
+  "recovery": "heuristic",
+  "expected": "שלום עולם טוב",
+  "why": "Glyphs are painted left to right, so the stream holds the line backwards. Output has to be in logical (reading) order."
+}
