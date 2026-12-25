@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-text-torture"
+description = "Small synthetic PDFs that break text extractors, with the text you should get"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Vinay Kumar" }]
+dependencies = []
+dynamic = ["version"]
+
+[project.urls]
+Repository = "https://github.com/vinay-tr/pdf-text-torture"
+
+[project.scripts]
+pdf-text-torture = "pdf_text_torture.cli:main"
+
+[tool.setuptools]
+packages = ["pdf_text_torture"]
+
+[tool.setuptools.dynamic]
+version = { attr = "pdf_text_torture.__version__" }
